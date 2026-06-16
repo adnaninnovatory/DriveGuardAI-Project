@@ -1,0 +1,21 @@
+{
+    "threshold": 0.52,
+    "class_indices": {
+        "0": "awake",
+        "1": "sleepy"
+    },
+    "img_size": [
+        96,
+        96
+    ],
+    "color_mode": "grayscale",
+    "target_recall": 0.95,
+    "test_metrics": {
+        "accuracy": 0.9413462104705259,
+        "auc": 0.9921566843986511,
+        "recall_drowsy": 0.9949940405244339,
+        "f1_drowsy": 0.9437033687542392,
+        "precision_drowsy": 0.8974414104493658,
+        "recall_target_met": true
+    }
+}
